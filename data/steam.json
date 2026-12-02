@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-11-30T19:02:49.615Z",
+  "updated": "2026-12-02T02:12:51.853Z",
   "games": [
     {
       "appid": 3216600,
@@ -70,8 +70,8 @@
       "release": "18 SEP 2023",
       "price": {
         "initial": 5999,
-        "final": 2999,
-        "discount": 50
+        "final": 5999,
+        "discount": 0
       }
     },
     {
@@ -154,8 +154,8 @@
       "release": "11 JUN 2025",
       "price": {
         "initial": 6999,
-        "final": 4689,
-        "discount": 33
+        "final": 6999,
+        "discount": 0
       }
     },
     {
@@ -168,8 +168,8 @@
       "release": "8 FEB 2024",
       "price": {
         "initial": 3999,
-        "final": 2999,
-        "discount": 25
+        "final": 3999,
+        "discount": 0
       }
     },
     {
@@ -196,8 +196,8 @@
       "release": "25 SEP 2025",
       "price": {
         "initial": 2899,
-        "final": 2029,
-        "discount": 30
+        "final": 2899,
+        "discount": 0
       }
     },
     {
@@ -219,7 +219,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_18.jpg?t=1796005437",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_19.jpg?t=1796170719",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -252,8 +252,8 @@
       "release": "3 FEB 2026",
       "price": {
         "initial": 975,
-        "final": 975,
-        "discount": 0
+        "final": 682,
+        "discount": 30
       }
     },
     {
