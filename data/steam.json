@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-02T02:12:51.853Z",
+  "updated": "2026-12-03T07:05:55.139Z",
   "games": [
     {
       "appid": 3216600,
@@ -112,8 +112,8 @@
       "release": "17 SEP 2024",
       "price": {
         "initial": 4999,
-        "final": 1999,
-        "discount": 60
+        "final": 4999,
+        "discount": 0
       }
     },
     {
@@ -240,20 +240,6 @@
         "initial": 2899,
         "final": 2319,
         "discount": 20
-      }
-    },
-    {
-      "appid": 3834090,
-      "priority": 20,
-      "date_added": 1770156256,
-      "name": "YAPYAP",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/399b7aa5bd9ea359e6d77cec3032758ea27c597b/header.jpg?t=1787811589",
-      "coming_soon": false,
-      "release": "3 FEB 2026",
-      "price": {
-        "initial": 975,
-        "final": 682,
-        "discount": 30
       }
     },
     {
