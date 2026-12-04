@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-03T07:05:55.139Z",
+  "updated": "2026-12-04T14:45:09.793Z",
   "games": [
     {
       "appid": 3216600,
@@ -17,7 +17,7 @@
       "priority": 2,
       "date_added": 1781981315,
       "name": "FINAL FANTASY VII REVELATION",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1793980510",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
       "coming_soon": true,
       "release": "8 ABR 2027",
       "price": {
@@ -51,7 +51,7 @@
       "priority": 5,
       "date_added": 1786791430,
       "name": "Persona 4 Revival ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796029730",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796379322",
       "coming_soon": true,
       "release": "17 FEB 2027",
       "price": {
@@ -177,7 +177,7 @@
       "priority": 15,
       "date_added": 1738425192,
       "name": "Warhammer 40,000: Space Marine 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/bb008c49b132a4038e40237e5d91b59bdb174e97/header_alt_assets_15_spanish.jpg?t=1795711428",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/bb008c49b132a4038e40237e5d91b59bdb174e97/header_alt_assets_15_spanish.jpg?t=1796377677",
       "coming_soon": false,
       "release": "9 SEP 2024",
       "price": {
@@ -210,8 +210,8 @@
       "release": "16 ABR 2026",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 3959,
+        "discount": 34
       }
     },
     {
@@ -219,7 +219,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_19.jpg?t=1796170719",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1796346712",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -233,7 +233,7 @@
       "priority": 19,
       "date_added": 1763466172,
       "name": "Dispatch",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1792683942",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
       "coming_soon": false,
       "release": "22 OCT 2025",
       "price": {
@@ -261,13 +261,13 @@
       "priority": 0,
       "date_added": 1782247708,
       "name": "PowerWash Simulator 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/91fea40a711c5a74cce1bb1a9e05c48a379f6aa0/header.jpg?t=1795772884",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/91fea40a711c5a74cce1bb1a9e05c48a379f6aa0/header.jpg?t=1796312896",
       "coming_soon": false,
       "release": "23 OCT 2025",
       "price": {
         "initial": 2499,
-        "final": 2499,
-        "discount": 0
+        "final": 1874,
+        "discount": 25
       }
     },
     {
