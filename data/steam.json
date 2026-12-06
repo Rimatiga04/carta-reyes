@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-05T15:32:41.086Z",
+  "updated": "2026-12-06T15:36:05.742Z",
   "games": [
     {
       "appid": 3216600,
@@ -307,9 +307,9 @@
       "coming_soon": false,
       "release": "24 SEP 2026",
       "price": {
-        "initial": 6999,
-        "final": 5599,
-        "discount": 20
+        "initial": 5999,
+        "final": 5999,
+        "discount": 0
       }
     },
     {
