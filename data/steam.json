@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-06T15:36:05.742Z",
+  "updated": "2026-12-07T19:08:36.406Z",
   "games": [
     {
       "appid": 3216600,
@@ -51,7 +51,7 @@
       "priority": 5,
       "date_added": 1786791430,
       "name": "Persona 4 Revival ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796379322",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796608394",
       "coming_soon": true,
       "release": "17 FEB 2027",
       "price": {
@@ -126,8 +126,8 @@
       "release": "8 NOV 2013",
       "price": {
         "initial": 2549,
-        "final": 2549,
-        "discount": 0
+        "final": 1529,
+        "discount": 40
       }
     },
     {
@@ -350,8 +350,8 @@
       "release": "5 DIC 2019",
       "price": {
         "initial": 5999,
-        "final": 1499,
-        "discount": 75
+        "final": 5999,
+        "discount": 0
       }
     }
   ]
