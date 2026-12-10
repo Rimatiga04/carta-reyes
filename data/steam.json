@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-09T20:46:47.075Z",
+  "updated": "2026-12-10T22:32:00.268Z",
   "games": [
     {
       "appid": 3216600,
@@ -177,7 +177,7 @@
       "priority": 15,
       "date_added": 1738425192,
       "name": "Warhammer 40,000: Space Marine 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/bb008c49b132a4038e40237e5d91b59bdb174e97/header_alt_assets_15_spanish.jpg?t=1796377677",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
       "coming_soon": false,
       "release": "9 SEP 2024",
       "price": {
@@ -266,8 +266,8 @@
       "release": "23 OCT 2025",
       "price": {
         "initial": 2499,
-        "final": 1874,
-        "discount": 25
+        "final": 2499,
+        "discount": 0
       }
     },
     {
@@ -303,13 +303,13 @@
       "priority": 0,
       "date_added": 1792568166,
       "name": "CONTROL Resonant",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1795010502",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/87577b6e2791aff330f5f4719a2ec0c762a2147f/header_alt_assets_0_spanish.jpg?t=1796909401",
       "coming_soon": false,
       "release": "24 SEP 2026",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 4799,
+        "discount": 20
       }
     },
     {
@@ -317,7 +317,7 @@
       "priority": 0,
       "date_added": 1792571986,
       "name": "Cyberpunk 2077",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "coming_soon": false,
       "release": "9 DIC 2020",
       "price": {
