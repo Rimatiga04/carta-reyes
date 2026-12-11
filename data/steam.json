@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-10T22:32:00.268Z",
+  "updated": "2026-12-11T23:21:55.514Z",
   "games": [
     {
       "appid": 3216600,
@@ -17,7 +17,7 @@
       "priority": 2,
       "date_added": 1781981315,
       "name": "FINAL FANTASY VII REVELATION",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796963379",
       "coming_soon": true,
       "release": "8 ABR 2027",
       "price": {
@@ -41,7 +41,7 @@
       "priority": 4,
       "date_added": 1780741198,
       "name": "Resident Evil Veronica",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1780990195",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
       "coming_soon": true,
       "release": "2027",
       "price": null
@@ -79,7 +79,7 @@
       "priority": 7,
       "date_added": 1771194404,
       "name": "Castlevania: Belmont's Curse",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b65aec2c398006aea8b76e1463cc34d0e4ba68b/header.jpg?t=1793067818",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b65aec2c398006aea8b76e1463cc34d0e4ba68b/header.jpg?t=1796948938",
       "coming_soon": false,
       "release": "14 OCT 2026",
       "price": {
@@ -219,7 +219,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1796719675",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1796970917",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -289,7 +289,7 @@
       "priority": 0,
       "date_added": 1785786160,
       "name": "Hozy",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/abe77fa1d9d2452e2b59d785fd6058e8b33868db/header.jpg?t=1794343489",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/abe77fa1d9d2452e2b59d785fd6058e8b33868db/header.jpg?t=1796986895",
       "coming_soon": false,
       "release": "30 MAR 2026",
       "price": {
@@ -322,8 +322,8 @@
       "release": "9 DIC 2020",
       "price": {
         "initial": 5999,
-        "final": 1799,
-        "discount": 70
+        "final": 5999,
+        "discount": 0
       }
     },
     {
@@ -336,8 +336,8 @@
       "release": "25 SEP 2023",
       "price": {
         "initial": 2999,
-        "final": 1799,
-        "discount": 40
+        "final": 2999,
+        "discount": 0
       }
     },
     {
@@ -353,6 +353,36 @@
         "final": 5999,
         "discount": 0
       }
+    },
+    {
+      "appid": 4231510,
+      "priority": 0,
+      "date_added": 1796982740,
+      "name": "The Simpsons™: Hit & Run",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796966043",
+      "coming_soon": true,
+      "release": "Por confirmarse",
+      "price": null
+    },
+    {
+      "appid": 4029400,
+      "priority": 0,
+      "date_added": 1796982747,
+      "name": "BioShock",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797026376",
+      "coming_soon": true,
+      "release": "2028",
+      "price": null
+    },
+    {
+      "appid": 2715540,
+      "priority": 0,
+      "date_added": 1796982756,
+      "name": "STAR WARS: Knights of the Old Republic Remake™",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+      "coming_soon": true,
+      "release": "Próximamente",
+      "price": null
     }
   ]
 }
