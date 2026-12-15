@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-13T21:25:54.216Z",
+  "updated": "2026-12-15T01:29:03.166Z",
   "games": [
     {
       "appid": 3216600,
@@ -17,7 +17,7 @@
       "priority": 2,
       "date_added": 1781981315,
       "name": "FINAL FANTASY VII REVELATION",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796963379",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1797216353",
       "coming_soon": true,
       "release": "8 ABR 2027",
       "price": {
@@ -126,8 +126,8 @@
       "release": "8 NOV 2013",
       "price": {
         "initial": 2549,
-        "final": 1529,
-        "discount": 40
+        "final": 2549,
+        "discount": 0
       }
     },
     {
@@ -369,7 +369,7 @@
       "priority": 0,
       "date_added": 1796982747,
       "name": "BioShock",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797026376",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797288061",
       "coming_soon": true,
       "release": "2028",
       "price": null
