@@ -1,13 +1,13 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-15T01:29:03.166Z",
+  "updated": "2026-12-16T02:15:50.989Z",
   "games": [
     {
       "appid": 3216600,
       "priority": 1,
       "date_added": 1786783199,
       "name": "KINGDOM HEARTS IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797323403",
       "coming_soon": true,
       "release": "2027",
       "price": null
@@ -93,7 +93,7 @@
       "priority": 8,
       "date_added": 1745269843,
       "name": "ULTRAKILL",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1792046802",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
       "coming_soon": false,
       "release": "3 SEP 2020",
       "price": {
@@ -219,7 +219,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1796970917",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1797304388",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -383,6 +383,20 @@
       "coming_soon": true,
       "release": "Próximamente",
       "price": null
+    },
+    {
+      "appid": 5260790,
+      "priority": 0,
+      "date_added": 1797360608,
+      "name": "Sendokai Champions: Rising Senkun",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/67403dc174f5a50e919c7efc6f2e4c0505b53042/header.jpg?t=1797006119",
+      "coming_soon": true,
+      "release": "Próximamente",
+      "price": {
+        "initial": 0,
+        "final": 0,
+        "discount": 0
+      }
     }
   ]
 }
