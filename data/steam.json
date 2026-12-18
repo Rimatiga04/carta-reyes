@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-17T12:55:47.408Z",
+  "updated": "2026-12-18T12:36:43.268Z",
   "games": [
     {
       "appid": 3216600,
@@ -70,8 +70,8 @@
       "release": "18 SEP 2023",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 2999,
+        "discount": 50
       }
     },
     {
@@ -98,8 +98,8 @@
       "release": "3 SEP 2020",
       "price": {
         "initial": 2149,
-        "final": 2149,
-        "discount": 0
+        "final": 1611,
+        "discount": 25
       }
     },
     {
@@ -112,8 +112,8 @@
       "release": "17 SEP 2024",
       "price": {
         "initial": 4999,
-        "final": 4999,
-        "discount": 0
+        "final": 1999,
+        "discount": 60
       }
     },
     {
@@ -126,8 +126,8 @@
       "release": "8 NOV 2013",
       "price": {
         "initial": 2549,
-        "final": 2549,
-        "discount": 0
+        "final": 1707,
+        "discount": 33
       }
     },
     {
@@ -140,8 +140,8 @@
       "release": "14 MAY 2025",
       "price": {
         "initial": 4999,
-        "final": 4999,
-        "discount": 0
+        "final": 2499,
+        "discount": 50
       }
     },
     {
@@ -154,8 +154,8 @@
       "release": "11 JUN 2025",
       "price": {
         "initial": 6999,
-        "final": 6999,
-        "discount": 0
+        "final": 4689,
+        "discount": 33
       }
     },
     {
@@ -168,8 +168,8 @@
       "release": "8 FEB 2024",
       "price": {
         "initial": 3999,
-        "final": 3999,
-        "discount": 0
+        "final": 2999,
+        "discount": 25
       }
     },
     {
@@ -182,8 +182,8 @@
       "release": "9 SEP 2024",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 1439,
+        "discount": 76
       }
     },
     {
@@ -196,8 +196,8 @@
       "release": "25 SEP 2025",
       "price": {
         "initial": 2899,
-        "final": 2899,
-        "discount": 0
+        "final": 1739,
+        "discount": 40
       }
     },
     {
@@ -219,13 +219,13 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg?t=1797404118",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21.jpg?t=1797596723",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
         "initial": 3999,
-        "final": 3999,
-        "discount": 0
+        "final": 1999,
+        "discount": 50
       }
     },
     {
@@ -238,8 +238,8 @@
       "release": "22 OCT 2025",
       "price": {
         "initial": 2899,
-        "final": 2899,
-        "discount": 0
+        "final": 2174,
+        "discount": 25
       }
     },
     {
@@ -252,22 +252,8 @@
       "release": "15 OCT 2020",
       "price": {
         "initial": 1899,
-        "final": 1899,
-        "discount": 0
-      }
-    },
-    {
-      "appid": 2968420,
-      "priority": 0,
-      "date_added": 1782247708,
-      "name": "PowerWash Simulator 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/91fea40a711c5a74cce1bb1a9e05c48a379f6aa0/header.jpg?t=1796312896",
-      "coming_soon": false,
-      "release": "23 OCT 2025",
-      "price": {
-        "initial": 2499,
-        "final": 2499,
-        "discount": 0
+        "final": 759,
+        "discount": 60
       }
     },
     {
@@ -280,8 +266,8 @@
       "release": "4 JUN 2025",
       "price": {
         "initial": 2399,
-        "final": 2399,
-        "discount": 0
+        "final": 1919,
+        "discount": 20
       }
     },
     {
@@ -294,8 +280,8 @@
       "release": "30 MAR 2026",
       "price": {
         "initial": 1499,
-        "final": 1499,
-        "discount": 0
+        "final": 1049,
+        "discount": 30
       }
     },
     {
@@ -322,8 +308,8 @@
       "release": "9 DIC 2020",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 1799,
+        "discount": 70
       }
     },
     {
@@ -336,8 +322,8 @@
       "release": "25 SEP 2023",
       "price": {
         "initial": 2999,
-        "final": 2999,
-        "discount": 0
+        "final": 1799,
+        "discount": 40
       }
     },
     {
@@ -350,8 +336,8 @@
       "release": "5 DIC 2019",
       "price": {
         "initial": 5999,
-        "final": 5999,
-        "discount": 0
+        "final": 1499,
+        "discount": 75
       }
     },
     {
