@@ -1,13 +1,13 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-18T12:36:43.268Z",
+  "updated": "2026-12-19T11:57:10.966Z",
   "games": [
     {
       "appid": 3216600,
       "priority": 1,
       "date_added": 1786783199,
       "name": "KINGDOM HEARTS IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797323403",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797636720",
       "coming_soon": true,
       "release": "2027",
       "price": null
@@ -173,20 +173,6 @@
       }
     },
     {
-      "appid": 2183900,
-      "priority": 15,
-      "date_added": 1738425192,
-      "name": "Warhammer 40,000: Space Marine 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
-      "coming_soon": false,
-      "release": "9 SEP 2024",
-      "price": {
-        "initial": 5999,
-        "final": 1439,
-        "discount": 76
-      }
-    },
-    {
       "appid": 1145350,
       "priority": 16,
       "date_added": 1717004082,
@@ -219,7 +205,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21.jpg?t=1797596723",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21.jpg?t=1797638069",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -375,7 +361,7 @@
       "priority": 0,
       "date_added": 1797360608,
       "name": "Sendokai Champions: Rising Senkun",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/67403dc174f5a50e919c7efc6f2e4c0505b53042/header.jpg?t=1797426706",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/67403dc174f5a50e919c7efc6f2e4c0505b53042/header.jpg?t=1797630230",
       "coming_soon": true,
       "release": "Próximamente",
       "price": {
