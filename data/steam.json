@@ -1,6 +1,6 @@
 {
   "steamid": "76561199066856681",
-  "updated": "2026-12-21T15:02:14.993Z",
+  "updated": "2026-12-22T13:54:46.312Z",
   "games": [
     {
       "appid": 3216600,
@@ -191,7 +191,7 @@
       "priority": 17,
       "date_added": 1755991885,
       "name": "PRAGMATA",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
       "coming_soon": false,
       "release": "16 ABR 2026",
       "price": {
@@ -205,7 +205,7 @@
       "priority": 18,
       "date_added": 1759515912,
       "name": "Sonic Racing: CrossWorlds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21.jpg?t=1797638069",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/860cbe958065be25f771fa470d63039388b67d91/header_alt_assets_21.jpg?t=1797890006",
       "coming_soon": false,
       "release": "25 SEP 2025",
       "price": {
@@ -355,20 +355,6 @@
       "coming_soon": true,
       "release": "Próximamente",
       "price": null
-    },
-    {
-      "appid": 5260790,
-      "priority": 0,
-      "date_added": 1797360608,
-      "name": "Sendokai Champions: Rising Senkun",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/b7ee870d8dcd4b828d2ee6662578185f9027da82/header.jpg?t=1797859378",
-      "coming_soon": false,
-      "release": "21 DIC 2026",
-      "price": {
-        "initial": 0,
-        "final": 0,
-        "discount": 0
-      }
     },
     {
       "appid": 5027260,
